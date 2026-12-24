@@ -1,58 +1,96 @@
-<a href="https://git.io/typing-svg"  align="center"><img src="https://readme-typing-svg.demolab.com?font=Shadows+Into+Light+Two&size=25&duration=3000&pause=1000&background=27FFBD00&center=true&random=true&width=435&lines=Hi+I+am+Faris+Iskandar+Hafidz%F0%9F%91%8B" alt="Typing SVG"  align="center" /></a>
-
-###
-
 <div align="center">
-  <img height="300" src="https://media2.giphy.com/media/v1.Y2lkPTc5MGI3NjExdzUwaTgyOGRoaTN1c2w4MDY2OG9tdm82djRlYnZhb3A3Z2VzdnBlYyZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9Zw/1ZlXGtKFZvsfS/giphy.gif"  />
+
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=26&duration=3000&pause=1000&color=36BCF7&center=true&vCenter=true&width=700&lines=%24+whoami;Faris+Iskandar+Hafidz;Technology+Enthusiast+%C2%B7+Curious+Learner+%C2%B7+Builder;%3E+building+with+purpose_" alt="Typing intro" />
+
+# Faris Iskandar Hafidz
+
+**Technology Enthusiast · Curious Learner · Builder**
+
 </div>
 
-###
+---
 
-<p align="center">Sometimes learning and sometimes growing, that is my principle in learning and growing in the world of technology.<br>I want to be able to develop my abilities further in projects that make me think hard and are able to be a better development step!<br>🌱✏️</p>
+## About
 
-###
+I have a strong curiosity about technology. I enjoy understanding how things work, exploring new ideas, trying different approaches, and turning curiosity into something meaningful.
 
-<h3 align="center">My skills</h3>
+To me, technology is not only about writing code. It is also about thinking critically, understanding problems, exploring possibilities, and building solutions with purpose.
 
-###
+I value continuous learning, experimentation, and the willingness to question assumptions. I do not see myself as an expert who has everything figured out. I see myself as someone who keeps learning, growing, and building things along the way.
+
+---
+
+## What Drives Me
+
+| Principle | What it means to me |
+|---|---|
+| **Curiosity** | Asking "how does this work?" and following the answer further than necessary. |
+| **Critical Thinking** | Questioning assumptions, including my own, before accepting a solution. |
+| **Experimentation** | Trying different approaches and learning from what breaks. |
+| **Building with Purpose** | Making things that solve a real problem, however small. |
+| **Continuous Growth** | Treating every project as a step in an ongoing process of learning. |
+
+---
+
+## Areas of Interest
+
+- Software Development
+- Artificial Intelligence
+- Computer Networking
+- Technology & Innovation
+
+---
+
+## Current Focus
+
+- Strengthening programming fundamentals
+- Improving logical and analytical thinking
+- Exploring AI-powered applications
+- Learning through hands-on projects and experimentation
+
+---
+
+## Beyond Technology
+
+- Mathematics and logical reasoning
+- Learning new languages
+- Exploring history, cultures, and different perspectives
+- Understanding how things work
+
+---
+
+## GitHub Activity
 
 <div align="center">
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/html5/html5-original.svg" style="height:30px; width:30px;" alt="html5 logo" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/css3/css3-original.svg" style="height:30px; width:30px;" alt="css3 logo" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/javascript/javascript-original.svg" style="height:30px; width:30px;" alt="javascript logo" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/bootstrap/bootstrap-original.svg" style="height:30px; width:30px;" alt="bootstrap logo" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/sass/sass-original.svg" style="height:30px; width:30px;" alt="sass logo" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/tailwindcss/tailwindcss-original-wordmark.svg" style="height:30px; width:30px;" alt="tailwindcss logo" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/bulma/bulma-plain.svg" style="height:30px; width:30px;" alt="bulma logo" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/vuejs/vuejs-original.svg" style="height:30px; width:30px;" alt="vuejs logo" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/php/php-original.svg" style="height:30px; width:30px;" alt="php logo" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/mysql/mysql-original.svg" style="height:30px; width:30px;" alt="mysql logo" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/figma/figma-original.svg" style="height:30px; width:30px;" alt="figma logo" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/arduino/arduino-original.svg" style="height:30px; width:30px;" alt="arduino logo" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/github/github-original.svg" style="height:30px; width:30px;" alt="github logo" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/git/git-original.svg" style="height:30px; width:30px;" alt="git logo" />
+
+
+<p align="center">
+  <img
+    height="165"
+    src="https://github-readme-stats.vercel.app/api?username=Hafezaul&show_icons=true&hide_border=true&include_all_commits=true&rank_icon=github&theme=transparent&title_color=888888&text_color=888888&icon_color=888888&bg_color=00000000"
+    alt="GitHub Statistics"
+  />
+  <img
+    height="165"
+    src="https://github-readme-stats.vercel.app/api/top-langs/?username=Hafezaul&layout=compact&langs_count=6&hide_border=true&theme=transparent&title_color=888888&text_color=888888&bg_color=00000000"
+    alt="Most Used Languages"
+  />
+</p>
+
+
 </div>
 
-###
+---
+
+## Connect With Me
+
+- GitHub: [github.com/Hafezaul](https://github.com/Hafezaul)
+- LinkedIn: [linkedin.com/in/farisiskandarhafidz](https://www.linkedin.com/in/farisiskandarhafidz/)
+- Instagram: [instagram.com/al_hafidz_295](https://www.instagram.com/al_hafidz_295/)
+- Website: [lizfia.my.id](https://lizfia.my.id)
+
+---
 
 <div align="center">
-  <a href="https://www.linkedin.com/in/farisiskandarhafidz/" target="_blank">
-    <img src="https://img.shields.io/static/v1?message=LinkedIn&logo=linkedin&label=&color=0077B5&logoColor=white&labelColor=&style=for-the-badge" height="40" alt="linkedin logo"  />
-  </a>
-  <a href="https://www.instagram.com/al_hafidz_295/" target="_blank">
-    <img src="https://img.shields.io/static/v1?message=Instagram&logo=instagram&label=&color=E4405F&logoColor=white&labelColor=&style=for-the-badge" height="40" alt="instagram logo"  />
-  </a>
-  <a href="https://linktr.ee/hafzz11" target="_blank">
-    <img src="https://img.shields.io/static/v1?message=Linktree&logo=linktree&label=&color=1de9b6&logoColor=white&labelColor=&style=for-the-badge" height="40" alt="linktree logo"  />
-  </a>
+<sub>Thanks for visiting. Always learning, always building.</sub>
 </div>
-
-###
-
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Hafezaul/Hafezaul/output/pacman-contribution-graph-dark.svg">
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Hafezaul/Hafezaul/output/pacman-contribution-graph.svg">
-  <img alt="pacman contribution graph" src="https://raw.githubusercontent.com/Hafezaul/Hafezaul/output/pacman-contribution-graph.svg">
-</picture>
-
-###
