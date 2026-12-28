@@ -4,7 +4,7 @@
 
 # Faris Iskandar Hafidz
 
-**Technology Enthusiast · Curious Learner · Builder**
+**Technology Enthusiast**
 
 </div>
 
